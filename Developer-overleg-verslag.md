@@ -10,5 +10,13 @@
 - Invite krijgt een api-only functie om toegang te vragen voor een rol
   - De managers van de rol krijgen een mail om dit goed te keuren (in invite)
   - na goedkeuren krijgt de gebruiker een mail (naar invite), en de deeplink naar de org
+- Bij het aanmaken van een applicatie in Access, maken we ook een rol in invite aan, onder de access applicatie
+- SCV vanuit CRM (te herkennen aan entitlements) is direct de eigenaar van de org
+  - Op dat moment wordt de org aangemaakt in access als deze nog niet bestaat
+  - Inclusief invite rollen, en de lidmaatschappen daarvan
+- De rol/rechten op het beheren van een applicatie in access staan in invite onder de access-applicatie
+  - Niet te verwarren met rollen in de applicatie, voor bijvoorbeeld PDP
+
+
 
 
