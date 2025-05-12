@@ -16,6 +16,7 @@
   - Inclusief invite rollen, en de lidmaatschappen daarvan
 - De rol/rechten op het beheren van een applicatie in access staan in invite onder de access-applicatie
   - Niet te verwarren met rollen in de applicatie, voor bijvoorbeeld PDP
+- Informatieprofielen worden in json-config. Bij het ophalen uit manage bij latere weergaven proberen we dit terug te leiden
 
 
 
