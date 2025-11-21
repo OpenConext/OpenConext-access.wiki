@@ -1,0 +1,11 @@
+| Permission | Organization Admin | Organization Member | Organization Guest | Application Member |
+|-----------|--------------------|----------------------|---------------------|--------------------|
+| Invite new organization admins | ✔️ | ❌ | ❌ | ❌ |
+| Invite new organization members | ✔️ | ❌ | ❌ | ❌ |
+| Invite new organization guests | ✔️ | ✔️ | ❌ | ❌ |
+| Accept / Deny join requests | ✔️ | ❌ | ❌ | ❌ |
+| View all applications | ✔️ | ✔️ | ❌ | ❌ |
+| CRUD all applications in the organization | ✔️ | ✔️ | ❌ | ❌ |
+| View own applications | ✔️ (implicit) | ✔️ (implicit) | ❌ | ✔️ |
+| CRUD own applications | ✔️ (implicit) | ❌ | ❌ | ✔️ |
+| App membership allowed | N/A | N/A | ✔️ | ✔️ (implicit) |
