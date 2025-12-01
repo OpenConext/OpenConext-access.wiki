@@ -8,6 +8,7 @@
 | View all applications | ✔️ | ✔️ | ❌ | ❌ |
 | CRUD all applications in the organization | ✔️ | ❌ | ❌ | ❌ |
 | View own applications | ✔️ (implicit) | ✔️ (implicit) | ❌ | ✔️ |
+| Create new applications with test connections | ✔️ (implicit) | ✔️ (implicit) | ✔️ | ❌ |
 | CRUD own applications | ✔️ (implicit) | ✔️ | ❌ | ✔️ |
 | App membership allowed | N/A | N/A | ✔️ | ✔️ (implicit) |
 
