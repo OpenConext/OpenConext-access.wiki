@@ -5,7 +5,7 @@ flowchart TD
     CheckMembership -->|No| CheckUserType{Is user external?}
     
     CheckUserType -->|Yes| AskChoice{User wants to create or join?}
-    AskChoice -->|Create| CreateOrg[Create new organization]
+    AskChoice -->|Create| CreateOrg[Create new organization and make user admin]
     AskChoice -->|Join| RequestJoin[Request to join existing organization]
     
     CreateOrg --> End
