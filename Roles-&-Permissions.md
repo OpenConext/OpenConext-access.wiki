@@ -7,6 +7,7 @@
 | Accept / Deny join requests | ✔️ | ❌ | ❌ | ❌ |
 | View all applications | ✔️ | ✔️ | ❌ | ❌ |
 | CRUD all applications in the organization | ✔️ | ❌ | ❌ | ❌ |
+| Request production status for connection | ✔️ | ❌ (Open issue, business decision) | ❌ | ❌ |
 | View own applications | ✔️ (implicit) | ✔️ (implicit) | ❌ | ✔️ |
 | Create new applications with test connections | ✔️ (implicit) | ✔️ (implicit) | ✔️ | ❌ |
 | CRUD own applications | ✔️ (implicit) | ✔️ | ❌ | ✔️ |
