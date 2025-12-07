@@ -10,10 +10,13 @@ flowchart TD
     
     CreateOrg --> End
     RequestJoin --> AdminReview{Admin accepts request?}
-    AdminReview -->|Yes| AddMember[Add user to organization as member]
+    AdminReview -->|Yes| AddExternalMember[Add user to organization as member]
     AdminReview -->|No| End
-    AddMember --> End
+    AddExternalMember --> End
     
-    CheckUserType -->|No - Internal| AddGuest[Add user to pre-provisioned organization as guest]
-    AddGuest --> End
+    CheckUserType -->|No - Internal| ExistingOrg{Existing organization?}
+    ExistingOrg -->|Yes| AddMember[Add user to organization as member]
+    ExistingOrg -->|No| ProvisionOrg[Just-in-time create organization, link to Manage IdP and add user as member]
+    AddMember --> End
+    ProvisionOrg --> End
 ```
