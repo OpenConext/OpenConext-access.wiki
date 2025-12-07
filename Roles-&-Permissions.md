@@ -14,4 +14,4 @@
 | App membership allowed | N/A | N/A | ✔️ | ✔️ (implicit) |
 
 
-Rights for Sandbox are separate from rights on Production
+Rights for Sandbox are 100% equal to Production, but new users are provisioned as admin's in organization. 
