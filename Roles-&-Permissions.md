@@ -1,3 +1,5 @@
+Rights for Sandbox are 100% equal to Production, but new users are provisioned as admin's in organization. 
+
 | Permission | Organization Admin | Organization Member | Organization Guest | Application Member |
 |-----------|--------------------|----------------------|---------------------|--------------------|
 | Invite new organization admins | ✔️ | ❌ | ❌ | ❌ |
@@ -12,6 +14,3 @@
 | Create new applications with test connections | ✔️ (implicit) | ✔️ (implicit) | ✔️ | ❌ |
 | CRUD own applications | ✔️ (implicit) | ✔️ | ❌ | ✔️ |
 | App membership allowed | N/A | N/A | ✔️ | ✔️ (implicit) |
-
-
-Rights for Sandbox are 100% equal to Production, but new users are provisioned as admin's in organization. 
