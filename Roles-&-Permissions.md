@@ -1,4 +1,4 @@
-Rights for Sandbox are 100% equal to Production, but new users are provisioned as admin's in organization. 
+Rights for Sandbox are 100% equal to Production, but new users are provisioned with the admin role in organisations on the Sandbox environment. 
 
 | Permission | Organization Admin | Organization Member | Organization Guest | Application Member |
 |-----------|--------------------|----------------------|---------------------|--------------------|
