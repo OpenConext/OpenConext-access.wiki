@@ -1,3 +1,5 @@
+Rights for Sandbox are 100% equal to Production, but new users are provisioned as admin's in organization.
+
 ```mermaid
 flowchart TD
     Start([Start]) --> CheckMembership{User has organization membership?}
