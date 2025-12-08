@@ -1,4 +1,4 @@
-Rights for Sandbox are 100% equal to Production, but new users are provisioned with the admin role in organisations on the Sandbox environment. 
+Rights for Sandbox are 100% equal to Production, but new users are provisioned with the admin (=feature toggle) role in organisations in the Sandbox environment. 
 
 ```mermaid
 flowchart TD
