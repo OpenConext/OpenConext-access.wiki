@@ -9,9 +9,9 @@ Rights for Sandbox are 100% equal to Production.
 | Accept / Deny join requests | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | View all applications | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | CRUD all applications in the organization | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Request production status for all apps | ✔️ | ❌ | ❌ | ✔️ | ❌ |
+| Request production status for all apps | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Request production status for own apps | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
-| View own applications | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| Create new applications with test connections | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
+| View own applications | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Create new applications with test connections | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | CRUD own applications | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | App membership allowed | N/A | N/A | N/A | ✔️ | ✔️ |
