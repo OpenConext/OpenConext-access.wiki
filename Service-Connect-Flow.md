@@ -2,8 +2,8 @@ Flow when a member of an organization wants to connect a service.
 ```mermaid
 flowchart TD
     %% Actors
-    SA[SURFAccess]
-    SM[SURFManage]
+    SA[User]
+    SM[Manage]
 
     %% Start
     SA --> U1[User requests Service–IdP connection]
@@ -12,7 +12,7 @@ flowchart TD
     U1 --> D0{Is user an admin?}
 
     %% Not an admin path
-    D0 -- No --> NA1[Send email to Service admin\nrequesting connection]
+    D0 -- No --> NA1[Send email to Service admin requesting connection]
     NA1 --> NA2[End]
 
     %% Admin path
