@@ -1,7 +1,7 @@
 | Tab | Org Admin | Internal Org Member | External Org Member |Org Guest | App Member |
 |-----|-----------|---------------------|----------------------|---------|------------|
 | Home | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
-| Gekoppelde Apps | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Gekoppelde Apps | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Eigen Apps | ✔️ | ✔️ | ✔️ | ❌ | ✔️ (scoped op app membership) |
 | Overige Apps (e.g. Catalogue) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Rollen (e.g. Invite) | ✔️ | ✔️ | ❌ | ❌ | ❌ |
