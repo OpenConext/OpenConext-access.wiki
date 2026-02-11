@@ -13,5 +13,6 @@ Rights for Sandbox are 100% equal to Production.
 | Request production status for own apps | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | View own applications | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Create new applications with test connections | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| CRUD own applications | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| CRU own applications | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Delete own applications | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | App membership allowed | N/A | N/A | N/A | ✔️ | ✔️ |
