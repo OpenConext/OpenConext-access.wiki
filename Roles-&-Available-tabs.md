@@ -2,7 +2,7 @@
 |-----|-----------|---------------------|----------------------|---------|------------|
 | Home | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Gekoppelde Apps | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-| Eigen Apps | ✔️ | ✔️ | ✔️ | ❌ | ✔️ (scoped op app membership) |
+| Eigen Apps | ✔️ | ✔️ | ✔️ | ✔️ (scoped op app membership) | ✔️ (scoped op app membership) |
 | Overige Apps (e.g. Catalogue) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Rollen (e.g. Invite) | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Samenwerkgroepen (e.g. SRAM) | ✔️ | ✔️ | ❌ | ❌ | ❌ |
