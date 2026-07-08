@@ -1,4 +1,5 @@
-Rights for Sandbox are 100% equal to Production.</p><p data-id="tgcwlirmpkps"
+Rights for Sandbox are 100% equal to Production.
+
 Permission | Institution Org Admin | External Org Admin | Institution Org Member | External Org Member | Org Guest | App Member
 -- | -- | -- | -- | -- | -- | --
 Invite new organization admins | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌
